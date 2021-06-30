@@ -28,6 +28,7 @@
       - primary
       - secondary
       - accent
+      - success
       - warning
       - error
       - info
