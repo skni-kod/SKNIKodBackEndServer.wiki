@@ -1,10 +1,6 @@
 * Przepisanie permisji
 * Przepisanie galerii (w tym momencie są przypięte do artykułów), aby można je było dodać do 
    - historii koła
-* CRUD na linki w stopce [ADMIN]
-   - link
-   - tytuł
-   - ikona [string]
 * Ustawienia strony jako jeden endpoint
    - tytuł witryny (karty w przeglądarce)
    - włączenie / wyłączenie rejestracji [bool]
