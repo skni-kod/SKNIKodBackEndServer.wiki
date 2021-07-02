@@ -4,7 +4,6 @@
 * Lepsza edycja profilu usera, możliwość edycji na raz opisu profilu + nowe opcje:
    - imię
    - nazwisko
-   - nick
    - linki
 * CRUD na linki w stopce [ADMIN]
    - link
