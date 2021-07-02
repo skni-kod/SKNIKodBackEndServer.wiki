@@ -6,10 +6,6 @@
    - sekcji
    - profilu usera
 * Przepisanie galerii (w tym momencie są przypięte do artykułów), aby można je było dodać do 
-   - artykułów 
-   - sekcji
-   - projektów
-   - hardware
    - historii koła
 * Lepsza edycja profilu usera, możliwość edycji na raz opisu profilu + nowe opcje:
    - imię
